@@ -28,4 +28,4 @@ Buka `http://localhost:3000` melalui peramban untuk melihat tabel jadwal truk da
 
 ## Lisensi
 
-Proyek ini menggunakan [Apache License 2.0](LICENSE).
+Proyek ini menggunakan [MIT License](LICENSE).
